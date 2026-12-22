@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html>
+<head><script src="./_runtime/open-from-disk.js" data-key="71623cbd-81f8-4f0b-9062-a5ba8ea8cfb9"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@1,6..72,300;1,6..72,400&amp;display=swap" rel="stylesheet">
+<script src="./image-slot.js"></script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #FBFAF7; color: #16130F; font-family: Manrope, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  * { box-sizing: border-box; }
+  a { color: #A0472A; text-decoration: none; }
+  a:hover { color: #16130F; }
+  @keyframes drawline { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+</style>
+</helmet>
+
+<div style="width:100%;overflow-x:hidden;background:#FBFAF7">
+
+<header style="position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(251,250,247,0.88);border-bottom:1px solid #E6E1D8">
+  <div style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,56px);height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+    <a href="#top" style="display:flex;flex-direction:column;gap:2px;color:#16130F">
+      <span style="font-size:16px;font-weight:600;letter-spacing:-0.01em">Ashish Tripathi</span>
+      <span style="font-size:9.5px;letter-spacing:0.16em;text-transform:uppercase;color:#6B655C;font-weight:600">Entrepreneur · Business &amp; Technology Operator</span>
+    </a>
+    <sc-if value="{{ desktopNav }}" hint-placeholder-val="{{ true }}">
+      <nav style="display:flex;align-items:center;gap:clamp(14px,2vw,30px);white-space:nowrap">
+        <a href="#journey" style="font-size:13.5px;font-weight:500;color:#403A33;white-space:nowrap">Journey</a>
+        <a href="#what-i-do" style="font-size:13.5px;font-weight:500;color:#403A33;white-space:nowrap">What I Do</a>
+        <a href="#cases" style="font-size:13.5px;font-weight:500;color:#403A33;white-space:nowrap">Case Studies</a>
+        <a href="#today" style="font-size:13.5px;font-weight:500;color:#403A33;white-space:nowrap">Building Today</a>
+        <a href="#contact" style="font-size:13px;font-weight:600;color:#FBFAF7;background:#16130F;padding:10px 18px;border-radius:2px;white-space:nowrap" style-hover="background:#A0472A;color:#FBFAF7">Let's Talk</a>
+      </nav>
+    </sc-if>
+    <sc-if value="{{ mobileNav }}" hint-placeholder-val="{{ false }}">
+      <button onClick="{{ toggleNav }}" style="display:flex;align-items:center;gap:10px;background:none;border:1px solid #D9D3C8;border-radius:2px;padding:9px 14px;font-family:inherit;font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#16130F;cursor:pointer">Menu</button>
+    </sc-if>
+  </div>
+  <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="border-top:1px solid #E6E1D8;background:#FBFAF7;padding:18px clamp(20px,4vw,56px) 26px;display:flex;flex-direction:column;gap:2px">
+      <a href="#journey" onClick="{{ closeNav }}" style="font-size:20px;font-weight:500;color:#16130F;padding:10px 0;border-bottom:1px solid #EDE8DF">Journey</a>
+      <a href="#what-i-do" onClick="{{ closeNav }}" style="font-size:20px;font-weight:500;color:#16130F;padding:10px 0;border-bottom:1px solid #EDE8DF">What I Do</a>
+      <a href="#cases" onClick="{{ closeNav }}" style="font-size:20px;font-weight:500;color:#16130F;padding:10px 0;border-bottom:1px solid #EDE8DF">Case Studies</a>
+      <a href="#today" onClick="{{ closeNav }}" style="font-size:20px;font-weight:500;color:#16130F;padding:10px 0;border-bottom:1px solid #EDE8DF">Building Today</a>
+      <a href="#contact" onClick="{{ closeNav }}" style="margin-top:14px;text-align:center;font-size:14px;font-weight:600;color:#FBFAF7;background:#16130F;padding:14px;border-radius:2px">Let's Talk</a>
+    </div>
+  </sc-if>
+</header>
+
+<section id="top" data-screen-label="Hero" style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,104px) clamp(20px,4vw,56px) clamp(40px,5vw,72px)">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(36px,5vw,72px);align-items:end">
+    <div>
+      <div data-reveal="" style="font-size:11.5px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;color:#A0472A;margin-bottom:clamp(20px,3vw,34px)">Entrepreneur · Business &amp; Technology Operator</div>
+      <h1 data-reveal="" style="margin:0;font-size:clamp(38px,6.2vw,82px);line-height:0.99;letter-spacing:-0.035em;font-weight:600;text-wrap:balance">I build businesses, products &amp; teams that grow.</h1>
+      <p data-reveal="" style="margin:clamp(24px,3vw,36px) 0 0;max-width:36em;font-size:clamp(15.5px,1.15vw,17.5px);line-height:1.62;color:#453F38;text-wrap:pretty">Over 20+ years, I have worked across technology, product, operations and entrepreneurship — building teams from the ground up, transforming complex operations, launching products and creating the systems required to scale.</p>
+      <div data-reveal="" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(28px,3.5vw,42px)">
+        <a href="#journey" style="font-size:14px;font-weight:600;color:#FBFAF7;background:#16130F;padding:15px 26px;border-radius:2px" style-hover="background:#A0472A">Explore My Journey</a>
+        <a href="#what-i-do" style="font-size:14px;font-weight:600;color:#16130F;border:1px solid #D9D3C8;padding:15px 26px;border-radius:2px" style-hover="border-color:#16130F">What I Do</a>
+      </div>
+    </div>
+    <div style="position:relative">
+      <div style="position:relative;aspect-ratio:4/5;width:100%;background:#F1EDE5;border:1px solid #E6E1D8">
+        <img src="./assets/ashish-portrait.png" alt="Ashish Tripathi" style="width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block">
+      </div>
+      <div style="position:absolute;left:0;bottom:-1px;transform:translateY(50%);background:#FBFAF7;border:1px solid #E6E1D8;padding:12px 18px;max-width:82%">
+        <span style="font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(15px,1.3vw,19px);line-height:1.35;color:#16130F">From code to teams. From operations to products. From products to growth.</span>
+      </div>
+    </div>
+  </div>
+
+  <div data-reveal="" style="margin-top:clamp(64px,7vw,104px);display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:1px;background:#E6E1D8;border-top:1px solid #E6E1D8;border-bottom:1px solid #E6E1D8">
+    <div style="background:#FBFAF7;padding:18px 4px 16px 0"><span style="font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:700;color:#16130F">Code</span></div>
+    <div style="background:#FBFAF7;padding:18px 4px 16px 18px"><span style="font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:700;color:#3E3830">Team</span></div>
+    <div style="background:#FBFAF7;padding:18px 4px 16px 18px"><span style="font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:700;color:#6B655C">Business</span></div>
+    <div style="background:#FBFAF7;padding:18px 4px 16px 18px"><span style="font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:700;color:#8A8377">Product</span></div>
+    <div style="background:#FBFAF7;padding:18px 4px 16px 18px"><span style="font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:700;color:#A0472A">Growth</span></div>
+  </div>
+</section>
+
+<section data-screen-label="Credibility" style="border-top:1px solid #E6E1D8;border-bottom:1px solid #E6E1D8;background:#F6F3EC">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(44px,5vw,68px) clamp(20px,4vw,56px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,3vw,40px)">
+    <div data-reveal="">
+      <div style="font-size:clamp(30px,4.6vw,62px);line-height:1;letter-spacing:-0.04em;font-weight:600"><span data-count="20" data-suffix="+">20+</span></div>
+      <div style="margin-top:10px;font-size:12.5px;line-height:1.4;color:#5C564D;font-weight:500">Years of experience</div>
+    </div>
+    <div data-reveal="">
+      <div style="font-size:clamp(30px,4.6vw,62px);line-height:1;letter-spacing:-0.04em;font-weight:600"><span data-count="225" data-suffix="">225</span></div>
+      <div style="margin-top:10px;font-size:12.5px;line-height:1.4;color:#5C564D;font-weight:500">Largest team led</div>
+    </div>
+    <div data-reveal="">
+      <div style="font-size:clamp(30px,4.6vw,62px);line-height:1;letter-spacing:-0.04em;font-weight:600"><span data-count="90" data-suffix="">90</span></div>
+      <div style="margin-top:10px;font-size:12.5px;line-height:1.4;color:#5C564D;font-weight:500">People built from the ground up</div>
+    </div>
+    <div data-reveal="">
+      <div style="font-size:clamp(30px,4.6vw,62px);line-height:1;letter-spacing:-0.04em;font-weight:600"><span data-count="7" data-suffix="+">7+</span></div>
+      <div style="margin-top:10px;font-size:12.5px;line-height:1.4;color:#5C564D;font-weight:500">Ideas / products taken into execution (0→1 or 1→10)</div>
+    </div>
+  </div>
+</section>
+
+<section id="what-i-do" data-screen-label="What I Do" style="max-width:1240px;margin:0 auto;padding:clamp(72px,8vw,132px) clamp(20px,4vw,56px)">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(20px,3vw,48px);align-items:end;padding-bottom:clamp(36px,4vw,56px);border-bottom:1px solid #E6E1D8">
+    <h2 data-reveal="" style="margin:0;font-size:clamp(30px,4vw,54px);line-height:1.04;letter-spacing:-0.03em;font-weight:600">What I bring to a business</h2>
+    <p data-reveal="" style="margin:0;font-size:15px;line-height:1.6;color:#5C564D;max-width:34em">Four capabilities that rarely sit in one person — and are most useful when they do.</p>
+  </div>
+
+  <div style="display:grid;gap:0">
+    <div data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(20px,4vw,64px);padding:clamp(36px,4.5vw,64px) 0;border-bottom:1px solid #E6E1D8">
+      <div>
+        <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:16px">
+          <span style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">01</span>
+          <span style="font-size:11.5px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#6B655C">Business &amp; Strategy</span>
+        </div>
+        <h3 style="margin:0;font-size:clamp(22px,2.3vw,32px);line-height:1.18;letter-spacing:-0.02em;font-weight:600;max-width:20em">Turning ineffective operations into effective, profitable businesses.</h3>
+      </div>
+      <div>
+        <p style="margin:0;font-size:15.5px;line-height:1.66;color:#453F38;text-wrap:pretty">I look at a business as a complete system — strategy, people, processes, technology, economics and execution. My focus is to identify where complexity is slowing the organisation down and convert it into a practical operating model that can execute and grow.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:22px">
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Business strategy</span>
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Operating model</span>
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Process transformation</span>
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Growth strategy</span>
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Execution planning</span>
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Technology-led transformation</span>
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Scaling operations</span>
+        </div>
+        <p style="margin:26px 0 0;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(17px,1.5vw,22px);line-height:1.4;color:#16130F;border-left:2px solid #A0472A;padding-left:18px">Strategy is valuable only when it changes what the organisation does next.</p>
+      </div>
+    </div>
+
+    <div data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(20px,4vw,64px);padding:clamp(36px,4.5vw,64px) 0;border-bottom:1px solid #E6E1D8">
+      <div>
+        <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:16px">
+          <span style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">02</span>
+          <span style="font-size:11.5px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#6B655C">Product &amp; Growth</span>
+        </div>
+        <h3 style="margin:0;font-size:clamp(22px,2.3vw,32px);line-height:1.18;letter-spacing:-0.02em;font-weight:600;max-width:20em">Building the product is only half the job. Making it grow is the other half.</h3>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:24px">
+          <span style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#16130F">Product</span>
+          <span style="width:16px;height:1px;background:#C9C2B6"></span>
+          <span style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#3E3830">Market</span>
+          <span style="width:16px;height:1px;background:#C9C2B6"></span>
+          <span style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#6B655C">Sales</span>
+          <span style="width:16px;height:1px;background:#C9C2B6"></span>
+          <span style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#8A8377">Marketing</span>
+          <span style="width:16px;height:1px;background:#C9C2B6"></span>
+          <span style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#A0472A">Growth</span>
+        </div>
+      </div>
+      <div>
+        <p style="margin:0;font-size:15.5px;line-height:1.66;color:#453F38;text-wrap:pretty">I work across the complete product lifecycle — from identifying the problem and defining the roadmap to building the team, establishing the go-to-market strategy, aligning sales and marketing and pushing the product toward commercial growth.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:22px">
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Product strategy</span>
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Roadmap</span>
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Prioritisation</span>
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Product-market fit</span>
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">GTM strategy</span>
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Sales enablement</span>
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Marketing alignment</span>
+          <span style="font-size:12px;font-weight:500;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Product growth</span>
+        </div>
+      </div>
+    </div>
+
+    <div data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(20px,4vw,64px);padding:clamp(36px,4.5vw,64px) 0;border-bottom:1px solid #E6E1D8">
+      <div>
+        <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:16px">
+          <span style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">03</span>
+          <span style="font-size:11.5px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#6B655C">Team &amp; People</span>
+        </div>
+        <h3 style="margin:0;font-size:clamp(22px,2.3vw,32px);line-height:1.18;letter-spacing:-0.02em;font-weight:600;max-width:20em">I build people who can eventually build the business without me.</h3>
+      </div>
+      <div>
+        <p style="margin:0;font-size:15.5px;line-height:1.66;color:#453F38;text-wrap:pretty">I have repeatedly built teams from the ground up — hiring the first employee, creating departments, developing leaders and establishing operating rhythms that allow teams to take ownership and operate independently.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:1px;background:#E6E1D8;margin-top:24px;border:1px solid #E6E1D8">
+          <div style="background:#FBFAF7;padding:18px">
+            <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#A0472A">Challenge</div>
+            <p style="margin:8px 0 0;font-size:13.5px;line-height:1.5;color:#453F38">Push people beyond their current comfort zone.</p>
+          </div>
+          <div style="background:#FBFAF7;padding:18px">
+            <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#A0472A">Ownership</div>
+            <p style="margin:8px 0 0;font-size:13.5px;line-height:1.5;color:#453F38">Give people responsibility, not just tasks.</p>
+          </div>
+          <div style="background:#FBFAF7;padding:18px">
+            <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#A0472A">Growth</div>
+            <p style="margin:8px 0 0;font-size:13.5px;line-height:1.5;color:#453F38">Develop people so they are capable of taking the next level.</p>
+          </div>
+        </div>
+        <p style="margin:26px 0 0;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(17px,1.5vw,22px);line-height:1.4;color:#16130F;border-left:2px solid #A0472A;padding-left:18px">People working with me should feel challenged — but they should also feel that they are significantly better when they leave than when they started.</p>
+      </div>
+    </div>
+
+    <div data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(20px,4vw,64px);padding:clamp(36px,4.5vw,64px) 0">
+      <div>
+        <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:16px">
+          <span style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">04</span>
+          <span style="font-size:11.5px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#6B655C">Technology &amp; Learning</span>
+        </div>
+        <h3 style="margin:0;font-size:clamp(22px,2.3vw,32px);line-height:1.18;letter-spacing:-0.02em;font-weight:600;max-width:20em">Technology is my foundation. Business is my playground.</h3>
+      </div>
+      <div>
+        <p style="margin:0;font-size:15.5px;line-height:1.66;color:#453F38;text-wrap:pretty">I started my career as a Java/J2EE developer and have continuously expanded my technology depth across .NET, PHP, frontend, mobile, MERN, cloud infrastructure, ERP and AI.</p>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-top:24px;padding:16px 0;border-top:1px solid #E6E1D8;border-bottom:1px solid #E6E1D8">
+          <span style="font-size:12.5px;font-weight:600;color:#16130F">Java / J2EE</span>
+          <span style="color:#B8B1A4;font-size:12px">→</span>
+          <span style="font-size:12.5px;font-weight:600;color:#16130F">.NET / PHP</span>
+          <span style="color:#B8B1A4;font-size:12px">→</span>
+          <span style="font-size:12.5px;font-weight:600;color:#16130F">Web / Mobile</span>
+          <span style="color:#B8B1A4;font-size:12px">→</span>
+          <span style="font-size:12.5px;font-weight:600;color:#16130F">MERN</span>
+          <span style="color:#B8B1A4;font-size:12px">→</span>
+          <span style="font-size:12.5px;font-weight:600;color:#16130F">Cloud</span>
+          <span style="color:#B8B1A4;font-size:12px">→</span>
+          <span style="font-size:12.5px;font-weight:600;color:#16130F">ERP / SaaS</span>
+          <span style="color:#B8B1A4;font-size:12px">→</span>
+          <span style="font-size:12.5px;font-weight:700;color:#A0472A">AI</span>
+        </div>
+        <p style="margin:26px 0 0;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(18px,1.7vw,25px);line-height:1.36;color:#16130F">My strength is not knowing everything. It is understanding something new quickly enough to determine what matters, what doesn't, and how to turn it into an executable plan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="From Code to Business" style="background:#16130F;color:#F6F3EC">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(72px,8vw,128px) clamp(20px,4vw,56px)">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(20px,3vw,48px);align-items:end;margin-bottom:clamp(44px,5vw,72px)">
+      <div>
+        <div data-reveal="" style="font-size:11.5px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;color:#C9743F;margin-bottom:18px">Evolution</div>
+        <h2 data-reveal="" style="margin:0;font-size:clamp(30px,4vw,54px);line-height:1.04;letter-spacing:-0.03em;font-weight:600;color:#F6F3EC">From Code to Business</h2>
+      </div>
+      <p data-reveal="" style="margin:0;font-size:15px;line-height:1.6;color:#A9A298;max-width:32em">Each step did not replace the last one. It added to it — which is why the technical judgement is still there underneath the business decisions.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1px;background:#2A2520;border:1px solid #2A2520">
+      <div data-reveal="" style="background:#16130F;padding:clamp(22px,2.6vw,32px)">
+        <div style="font-size:11px;font-weight:700;color:#7A736A;letter-spacing:0.1em">01</div>
+        <div style="margin-top:34px;font-size:clamp(18px,1.7vw,23px);font-weight:600;letter-spacing:-0.02em;color:#F6F3EC">Developer</div>
+        <div style="margin-top:8px;font-size:13px;color:#A9A298;line-height:1.5">Technology foundation</div>
+      </div>
+      <div data-reveal="" style="background:#16130F;padding:clamp(22px,2.6vw,32px)">
+        <div style="font-size:11px;font-weight:700;color:#7A736A;letter-spacing:0.1em">02</div>
+        <div style="margin-top:34px;font-size:clamp(18px,1.7vw,23px);font-weight:600;letter-spacing:-0.02em;color:#F6F3EC">Tech Lead</div>
+        <div style="margin-top:8px;font-size:13px;color:#A9A298;line-height:1.5">Technical ownership</div>
+      </div>
+      <div data-reveal="" style="background:#16130F;padding:clamp(22px,2.6vw,32px)">
+        <div style="font-size:11px;font-weight:700;color:#7A736A;letter-spacing:0.1em">03</div>
+        <div style="margin-top:34px;font-size:clamp(18px,1.7vw,23px);font-weight:600;letter-spacing:-0.02em;color:#F6F3EC">Team Leader</div>
+        <div style="margin-top:8px;font-size:13px;color:#A9A298;line-height:1.5">People &amp; delivery</div>
+      </div>
+      <div data-reveal="" style="background:#16130F;padding:clamp(22px,2.6vw,32px)">
+        <div style="font-size:11px;font-weight:700;color:#7A736A;letter-spacing:0.1em">04</div>
+        <div style="margin-top:34px;font-size:clamp(18px,1.7vw,23px);font-weight:600;letter-spacing:-0.02em;color:#F6F3EC">Entrepreneur</div>
+        <div style="margin-top:8px;font-size:13px;color:#A9A298;line-height:1.5">Building organisations</div>
+      </div>
+      <div data-reveal="" style="background:#16130F;padding:clamp(22px,2.6vw,32px)">
+        <div style="font-size:11px;font-weight:700;color:#7A736A;letter-spacing:0.1em">05</div>
+        <div style="margin-top:34px;font-size:clamp(18px,1.7vw,23px);font-weight:600;letter-spacing:-0.02em;color:#F6F3EC">Business Operator</div>
+        <div style="margin-top:8px;font-size:13px;color:#A9A298;line-height:1.5">Strategy &amp; operations</div>
+      </div>
+      <div data-reveal="" style="background:#16130F;padding:clamp(22px,2.6vw,32px)">
+        <div style="font-size:11px;font-weight:700;color:#7A736A;letter-spacing:0.1em">06</div>
+        <div style="margin-top:34px;font-size:clamp(18px,1.7vw,23px);font-weight:600;letter-spacing:-0.02em;color:#F6F3EC">Product Leader</div>
+        <div style="margin-top:8px;font-size:13px;color:#A9A298;line-height:1.5">Products &amp; GTM</div>
+      </div>
+      <div data-reveal="" style="background:#1D1913;padding:clamp(22px,2.6vw,32px)">
+        <div style="font-size:11px;font-weight:700;color:#C9743F;letter-spacing:0.1em">07</div>
+        <div style="margin-top:34px;font-size:clamp(18px,1.7vw,23px);font-weight:600;letter-spacing:-0.02em;color:#F6F3EC">Founder</div>
+        <div style="margin-top:8px;font-size:13px;color:#C6BEB2;line-height:1.5">Building scalable businesses</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="journey" data-screen-label="Career Journey" style="max-width:1240px;margin:0 auto;padding:clamp(72px,8vw,132px) clamp(20px,4vw,56px)">
+  <div data-reveal="" style="margin-bottom:clamp(44px,5vw,76px)">
+    <div style="font-size:11.5px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;color:#A0472A;margin-bottom:18px">Career Journey</div>
+    <h2 style="margin:0;font-size:clamp(20px,2.9vw,36px);line-height:1.15;letter-spacing:-0.03em;font-weight:600">A career built by expanding the scope of responsibility.</h2>
+  </div>
+
+  <div data-reveal="" style="margin-bottom:clamp(48px,5.5vw,80px);padding:clamp(22px,2.8vw,36px);background:#F6F3EC;border:1px solid #E6E1D8">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:clamp(18px,2.2vw,26px)">
+      <div>
+        <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#6B655C">Career lifeline · 2006 to 2026</div>
+        <div style="margin-top:8px;font-size:clamp(20px,2vw,26px);font-weight:600;letter-spacing:-0.02em">Twenty years, four chapters.</div>
+      </div>
+      <a href="Career-Lifeline.dc.html" style="font-size:13.5px;font-weight:600;color:#16130F;border-bottom:1px solid #A0472A;padding-bottom:3px" style-hover="color:#A0472A">See the full lifeline →</a>
+    </div>
+    <div style="display:flex;align-items:flex-end;gap:4px;height:clamp(150px,15vw,190px);border-bottom:2px solid #16130F">
+      <div style="flex:6 1 0;min-width:0;height:36%;background:#E1DBD1;padding:clamp(8px,1.2vw,14px);display:flex;flex-direction:column;justify-content:space-between"><span style="font-size:clamp(15px,1.8vw,22px);font-weight:600;letter-spacing:-0.03em;color:#16130F">15%</span><span style="font-size:clamp(9.5px,0.9vw,11px);letter-spacing:0.12em;text-transform:uppercase;font-weight:700;color:#16130F">Builder</span></div>
+      <div style="flex:4 1 0;min-width:0;height:56%;background:#B8B1A4;padding:clamp(8px,1.2vw,14px);display:flex;flex-direction:column;justify-content:space-between"><span style="font-size:clamp(15px,1.8vw,22px);font-weight:600;letter-spacing:-0.03em;color:#16130F">25%</span><span style="font-size:clamp(9.5px,0.9vw,11px);letter-spacing:0.12em;text-transform:uppercase;font-weight:700;color:#16130F">Team maker</span></div>
+      <div style="flex:4 1 0;min-width:0;height:56%;background:#3E3830;padding:clamp(8px,1.2vw,14px);display:flex;flex-direction:column;justify-content:space-between"><span style="font-size:clamp(15px,1.8vw,22px);font-weight:600;letter-spacing:-0.03em;color:#F6F3EC">25%</span><span style="font-size:clamp(9.5px,0.9vw,11px);letter-spacing:0.12em;text-transform:uppercase;font-weight:700;color:#F6F3EC">Turnaround</span></div>
+      <div style="flex:6 1 0;min-width:0;height:80%;background:#A0472A;padding:clamp(8px,1.2vw,14px);display:flex;flex-direction:column;justify-content:space-between"><span style="font-size:clamp(15px,1.8vw,22px);font-weight:600;letter-spacing:-0.03em;color:#FBFAF7">35%</span><span style="font-size:clamp(9.5px,0.9vw,11px);letter-spacing:0.12em;text-transform:uppercase;font-weight:700;color:#FBFAF7">Founder</span></div>
+    </div>
+    <div style="display:flex;gap:4px;margin-top:10px;font-size:11.5px;line-height:1.45;color:#5C564D">
+      <div style="flex:6 1 0;min-width:0"><b style="color:#16130F;font-weight:600">2006</b><br>Agilyst</div>
+      <div style="flex:4 1 0;min-width:0"><b style="color:#16130F;font-weight:600">2012</b><br>NZ Tech</div>
+      <div style="flex:4 1 0;min-width:0"><b style="color:#16130F;font-weight:600">2016</b><br>ClickLabs</div>
+      <div style="flex:6 1 0;min-width:0"><b style="color:#16130F;font-weight:600">2019</b><br>NestorBird</div>
+    </div>
+    <p style="margin:16px 0 0;font-size:12.5px;line-height:1.5;color:#5C564D">Width is time in years. Height is how much each chapter shapes the leader today.</p>
+  </div>
+
+  <div data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(20px,4vw,64px);padding:clamp(30px,3.5vw,48px) 0;border-top:1px solid #E6E1D8">
+    <div>
+      <div style="font-size:11.5px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#6B655C">Early Career</div>
+      <h3 style="margin:14px 0 0;font-size:clamp(21px,2.1vw,30px);line-height:1.2;letter-spacing:-0.02em;font-weight:600">Product &amp; Technology</h3>
+      <div style="margin-top:20px;display:flex;align-items:center;gap:10px">
+        <span style="font-size:12.5px;font-weight:600;color:#16130F;border:1px solid #E1DBD1;padding:6px 11px">Developer</span>
+        <span style="color:#B8B1A4">→</span>
+        <span style="font-size:12.5px;font-weight:600;color:#16130F;border:1px solid #E1DBD1;padding:6px 11px">Tech Lead</span>
+      </div>
+    </div>
+    <div>
+      <p style="margin:0;font-size:15.5px;line-height:1.66;color:#453F38;text-wrap:pretty">Started my professional career with a product-based automobile technology company working on Java/J2EE. The potential to lead people was recognised early, and responsibility expanded from technology to the entire team.</p>
+      <p style="margin:24px 0 0;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(16px,1.4vw,21px);line-height:1.4;color:#16130F;border-left:2px solid #A0472A;padding-left:18px">Technical depth gives you credibility. Leadership requires much more than technical depth.</p>
+    </div>
+  </div>
+
+  <div data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(20px,4vw,64px);padding:clamp(30px,3.5vw,48px) 0;border-top:1px solid #E6E1D8">
+    <div>
+      <div style="font-size:11.5px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#6B655C">Agilyst Consulting</div>
+      <h3 style="margin:14px 0 0;font-size:clamp(21px,2.1vw,30px);line-height:1.2;letter-spacing:-0.02em;font-weight:600">Learning to lead beyond technology</h3>
+      <div style="margin-top:20px;display:flex;align-items:baseline;gap:10px">
+        <span style="font-size:clamp(28px,3vw,40px);font-weight:600;letter-spacing:-0.03em">~35</span>
+        <span style="font-size:12.5px;color:#5C564D;font-weight:500">people in the team</span>
+      </div>
+    </div>
+    <div>
+      <p style="margin:0;font-size:15.5px;line-height:1.66;color:#453F38;text-wrap:pretty">The company expanded into a broader consulting environment involving .NET and PHP teams, and I was given responsibility for teams outside my original technology stack.</p>
+      <p style="margin:24px 0 0;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(16px,1.4vw,21px);line-height:1.4;color:#16130F;border-left:2px solid #A0472A;padding-left:18px">Programming languages change. The fundamentals of leadership, problem solving and ownership don't.</p>
+    </div>
+  </div>
+
+  <div data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(20px,4vw,64px);padding:clamp(30px,3.5vw,48px) 0;border-top:1px solid #E6E1D8;border-bottom:1px solid #E6E1D8">
+    <div>
+      <div style="font-size:11.5px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:#6B655C">NZTech</div>
+      <h3 style="margin:14px 0 0;font-size:clamp(21px,2.1vw,30px);line-height:1.2;letter-spacing:-0.02em;font-weight:600">Building from zero</h3>
+      <div style="margin-top:20px;display:flex;align-items:baseline;gap:10px">
+        <span style="font-size:clamp(28px,3vw,40px);font-weight:600;letter-spacing:-0.03em">1 → 65</span>
+        <span style="font-size:12.5px;color:#5C564D;font-weight:500">first hire to organisation</span>
+      </div>
+    </div>
+    <div>
+      <p style="margin:0;font-size:15.5px;line-height:1.66;color:#453F38;text-wrap:pretty">Joined an early-stage technology company as Technical Director, focused on theme-based websites and ecommerce, primarily on .NET. I joined early enough to hire the first employee, and built the organisation to 65 people while delivering significant international projects and partnerships.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:22px">
+        <span style="font-size:12px;font-weight:600;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Pottermore</span>
+        <span style="font-size:12px;font-weight:600;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Turkish Airlines</span>
+        <span style="font-size:12px;font-weight:600;color:#403A33;border:1px solid #E1DBD1;padding:6px 11px">Vistaprint</span>
+      </div>
+      <p style="margin:24px 0 0;font-size:15.5px;font-weight:600;line-height:1.45;color:#16130F">Building an organisation, not simply managing a team.</p>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="ClickLabs Case Study" style="background:#F6F3EC;border-top:1px solid #E6E1D8;border-bottom:1px solid #E6E1D8">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(72px,8vw,128px) clamp(20px,4vw,56px)">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(28px,4vw,72px)">
+      <div>
+        <div data-reveal="" style="font-size:11.5px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;color:#A0472A;margin-bottom:18px">ClickLabs · 2016 onwards</div>
+        <h2 data-reveal="" style="margin:0;font-size:clamp(30px,4vw,54px);line-height:1.04;letter-spacing:-0.03em;font-weight:600">From chaos to scale</h2>
+        <p data-reveal="" style="margin:26px 0 0;font-size:15.5px;line-height:1.66;color:#453F38;max-width:34em;text-wrap:pretty">When I joined, the services division was running approximately 135 projects. The challenge was not simply delivery — it was complexity, a lack of structure, competing priorities and operational chaos. My work was to bring the division into a more structured and mature operating model.</p>
+        <sc-if value="{{ paperCL }}" hint-placeholder-val="{{ true }}">
+        <div data-reveal="" style="margin-top:36px;position:relative;padding:clamp(30px,3.6vw,48px) clamp(18px,2.8vw,38px) clamp(30px,3.6vw,46px);background:radial-gradient(ellipse 70% 55% at 26% 10%,rgba(255,241,216,0.95) 0%,rgba(255,241,216,0) 70%),radial-gradient(ellipse 55% 45% at 88% 96%,rgba(160,71,42,0.12) 0%,rgba(160,71,42,0) 70%),linear-gradient(160deg,#E7DFD0 0%,#D8CDBA 100%);box-shadow:inset 0 0 90px rgba(22,19,15,0.12)">
+          <figure style="margin:0;position:relative;transform:rotate(-1.4deg);filter:drop-shadow(0 18px 22px rgba(22,19,15,0.22)) drop-shadow(0 3px 4px rgba(22,19,15,0.14))">
+            <div style="background:#FFFDF8;padding:10px 10px 0;clip-path:polygon(0 0,100% 0,100% 96%,97% 98.6%,93% 96.6%,89% 99%,85% 97%,80% 99.5%,76% 97.1%,71% 98.8%,66% 96.4%,61% 99%,56% 97.2%,51% 99.4%,46% 96.8%,41% 98.6%,36% 96.5%,31% 99%,26% 97.4%,21% 99.2%,16% 96.6%,11% 98.7%,6% 97%,2% 99%,0 97%)">
+              <div style="aspect-ratio:4/3;overflow:hidden;background:#EDE8DF">
+                <img src="assets/clicklabs-values-board.jpg" alt="Handwritten values and principles board from the ClickLabs delivery organisation" style="width:100%;height:100%;object-fit:cover;object-position:center 32%;display:block">
+              </div>
+              <figcaption style="padding:12px 6px 30px;font-family:Newsreader,Georgia,serif;font-style:italic;font-size:15px;line-height:1.45;color:#453F38">The operating model, written by the team on the wall — values and principles everyone agreed to work by.</figcaption>
+            </div>
+            <span aria-hidden="true" style="position:absolute;top:-11px;left:50%;width:96px;height:24px;margin-left:-48px;background:rgba(246,238,216,0.8);transform:rotate(-3deg);box-shadow:0 1px 2px rgba(22,19,15,0.12)"></span>
+          </figure>
+          <div style="position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,26px);margin-top:-4px">
+            <div style="transform:rotate(2.4deg) translateY(6px);filter:drop-shadow(0 14px 16px rgba(22,19,15,0.22)) drop-shadow(0 2px 3px rgba(22,19,15,0.14))">
+              <div style="background:#FFFDF8;padding:12px 8px 8px;clip-path:polygon(0 3%,4% 1%,9% 2.6%,14% 0.4%,19% 2.2%,25% 0.8%,31% 2.8%,37% 0.5%,43% 2.4%,49% 0.9%,55% 2.7%,61% 0.6%,67% 2.3%,73% 0.8%,79% 2.9%,85% 0.7%,91% 2.5%,96% 0.9%,100% 2.2%,100% 100%,0 100%)">
+                <div style="aspect-ratio:4/3;overflow:hidden;background:#EDE8DF">
+                  <img src="assets/clicklabs-team-moment.jpg" alt="ClickLabs team gathered together at an internal milestone" style="width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block">
+                </div>
+              </div>
+            </div>
+            <div style="position:relative;transform:rotate(-2.6deg) translateY(14px);filter:drop-shadow(0 14px 16px rgba(22,19,15,0.22)) drop-shadow(0 2px 3px rgba(22,19,15,0.14))">
+              <div style="background:#FFFDF8;padding:8px 8px 14px;clip-path:polygon(0 0,100% 0,100% 97%,95% 99.2%,89% 97.2%,83% 99.6%,77% 97.6%,71% 99.3%,65% 97%,59% 99.5%,53% 97.4%,47% 99.6%,41% 97.1%,35% 99.2%,29% 97.5%,23% 99.6%,17% 97.2%,11% 99.3%,5% 97.4%,0 99%)">
+                <div style="aspect-ratio:4/3;overflow:hidden;background:#EDE8DF">
+                  <img src="assets/clicklabs-team-group.jpg" alt="ClickLabs delivery team group photograph outside the office" style="width:100%;height:100%;object-fit:cover;object-position:center 55%;display:block">
+                </div>
+              </div>
+              <span aria-hidden="true" style="position:absolute;top:-9px;right:14px;width:64px;height:20px;background:rgba(246,238,216,0.8);transform:rotate(8deg);box-shadow:0 1px 2px rgba(22,19,15,0.12)"></span>
+            </div>
+          </div>
+        </div>
+        </sc-if>
+        <sc-if value="{{ gridCL }}" hint-placeholder-val="{{ false }}">
+        <div data-reveal="" style="margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:1px;background:#E1DBD1;border:1px solid #E1DBD1">
+          <figure style="margin:0;grid-column:1/-1;background:#FBFAF7">
+            <div style="aspect-ratio:4/3;overflow:hidden;background:#EDE8DF">
+              <img src="assets/clicklabs-values-board.jpg" alt="Handwritten values and principles board from the ClickLabs delivery organisation" style="width:100%;height:100%;object-fit:cover;object-position:center 32%;display:block">
+            </div>
+            <figcaption style="padding:14px 16px;font-size:12.5px;line-height:1.5;color:#5C564D">The operating model, written by the team on the wall — values and principles everyone agreed to work by.</figcaption>
+          </figure>
+          <div style="aspect-ratio:4/3;overflow:hidden;background:#EDE8DF">
+            <img src="assets/clicklabs-team-moment.jpg" alt="ClickLabs team gathered together at an internal milestone" style="width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block">
+          </div>
+          <div style="aspect-ratio:4/3;overflow:hidden;background:#EDE8DF">
+            <img src="assets/clicklabs-team-group.jpg" alt="ClickLabs delivery team group photograph outside the office" style="width:100%;height:100%;object-fit:cover;object-position:center 55%;display:block">
+          </div>
+        </div>
+        </sc-if>
+      </div>
+      <div data-reveal="">
+        <div style="display:grid;gap:1px;background:#E1DBD1;border:1px solid #E1DBD1">
+          <div style="background:#FBFAF7;padding:clamp(20px,2.4vw,30px)">
+            <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#8A8377">Inherited</div>
+            <div style="margin-top:12px;font-size:clamp(26px,2.8vw,38px);font-weight:600;letter-spacing:-0.03em">135 projects</div>
+            <p style="margin:8px 0 0;font-size:13.5px;line-height:1.55;color:#5C564D">Competing priorities, thin structure, no shared operating rhythm.</p>
+          </div>
+          <div style="background:#FBFAF7;padding:clamp(20px,2.4vw,30px)">
+            <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#8A8377">What changed</div>
+            <ul style="margin:12px 0 0;padding-left:18px;font-size:14px;line-height:1.7;color:#403A33">
+              <li>A structured, mature delivery operating model</li>
+              <li>Products launched alongside the service business</li>
+              <li>ERPNext added as a new vertical</li>
+              <li>Service operations improved end to end</li>
+            </ul>
+          </div>
+          <div style="background:#FBFAF7;padding:clamp(20px,2.4vw,30px)">
+            <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#8A8377">Outcome</div>
+            <div style="margin-top:12px;font-size:clamp(26px,2.8vw,38px);font-weight:600;letter-spacing:-0.03em">225-person service organisation</div>
+            <p style="margin:8px 0 0;font-size:13.5px;line-height:1.55;color:#5C564D">Reached the highest historical revenue level of the service division.</p>
+          </div>
+        </div>
+        <div style="margin-top:28px;padding:clamp(24px,3vw,36px);background:#16130F;color:#F6F3EC">
+          <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#C9743F">What I learned</div>
+          <p style="margin:16px 0 0;font-size:clamp(24px,2.8vw,38px);line-height:1.1;letter-spacing:-0.03em;font-weight:600">Growth and scale are different problems.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="today" data-screen-label="Building Today" style="max-width:1240px;margin:0 auto;padding:clamp(72px,8vw,132px) clamp(20px,4vw,56px)">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(40px,4.5vw,64px)">
+    <div>
+      <div data-reveal="" style="font-size:11.5px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;color:#A0472A;margin-bottom:18px">Current chapter</div>
+      <h2 data-reveal="" style="margin:0;font-size:clamp(30px,4vw,54px);line-height:1.04;letter-spacing:-0.03em;font-weight:600">Building today.</h2>
+      <p data-reveal="" style="margin:22px 0 0;font-size:16.5px;line-height:1.6;color:#453F38;max-width:32em"><strong style="font-weight:600">NestorBird</strong> — a vertical SaaS venture studio focused on Retail, Healthcare &amp; Manufacturing.</p>
+    </div>
+    <div data-reveal="" style="display:flex;flex-wrap:wrap;align-items:center;gap:10px">
+      <span style="font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#8A8377">Services</span>
+      <span style="color:#B8B1A4">→</span>
+      <span style="font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#6B655C">Enterprise expertise</span>
+      <span style="color:#B8B1A4">→</span>
+      <span style="font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#3E3830">Venture studio</span>
+      <span style="color:#B8B1A4">→</span>
+      <span style="font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#A0472A">Product-led SaaS</span>
+    </div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1px;background:#E6E1D8;border:1px solid #E6E1D8">
+    <div data-reveal="" style="background:#16130F;color:#F6F3EC;padding:clamp(26px,3vw,40px);grid-column:span 2;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:260px">
+      <div>
+        <div style="display:flex;align-items:center;gap:12px">
+          <span style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#C9743F">Flagship</span>
+        </div>
+        <div style="margin-top:22px;font-size:clamp(32px,3.6vw,48px);font-weight:600;letter-spacing:-0.03em">GETPOS</div>
+        <p style="margin:12px 0 0;font-size:15.5px;line-height:1.6;color:#C6BEB2;max-width:26em">Retail Operating System / POS — the product carrying the most of my current time, from roadmap through go-to-market.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:16px">
+        <a href="#contact" style="font-size:13.5px;font-weight:600;color:#F6F3EC;border-bottom:1px solid #4A443C;padding-bottom:3px" style-hover="border-color:#C9743F;color:#C9743F">Explore GETPOS →</a>
+        <a href="#contact" style="font-size:13.5px;font-weight:600;color:#A9A298;border-bottom:1px solid #2A2520;padding-bottom:3px" style-hover="color:#F6F3EC">Explore NestorBird →</a>
+      </div>
+    </div>
+    <div data-reveal="" style="background:#FBFAF7;padding:clamp(24px,2.6vw,32px);display:flex;flex-direction:column;justify-content:space-between;gap:20px;min-height:180px">
+      <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#8A8377">Manufacturing</div>
+      <div>
+        <div style="font-size:clamp(22px,2.2vw,28px);font-weight:600;letter-spacing:-0.02em">Verixor</div>
+        <p style="margin:8px 0 0;font-size:13.5px;line-height:1.55;color:#5C564D">Pharma Manufacturing</p>
+      </div>
+    </div>
+    <div data-reveal="" style="background:#FBFAF7;padding:clamp(24px,2.6vw,32px);display:flex;flex-direction:column;justify-content:space-between;gap:20px;min-height:180px">
+      <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#8A8377">Healthcare</div>
+      <div>
+        <div style="font-size:clamp(22px,2.2vw,28px);font-weight:600;letter-spacing:-0.02em">Swanity</div>
+        <p style="margin:8px 0 0;font-size:13.5px;line-height:1.55;color:#5C564D">Healthcare ERP</p>
+      </div>
+    </div>
+    <div data-reveal="" style="background:#FBFAF7;padding:clamp(24px,2.6vw,32px);display:flex;flex-direction:column;justify-content:space-between;gap:20px;min-height:180px">
+      <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#8A8377">In progress</div>
+      <div>
+        <div style="font-size:clamp(20px,2vw,25px);font-weight:600;letter-spacing:-0.02em">Other product &amp; AI initiatives</div>
+        <p style="margin:8px 0 0;font-size:13.5px;line-height:1.55;color:#5C564D">Early-stage work inside the studio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cases" data-screen-label="Case Studies" style="background:#16130F;color:#F6F3EC">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(72px,8vw,132px) clamp(20px,4vw,56px)">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(20px,3vw,48px);align-items:end;margin-bottom:clamp(40px,5vw,68px)">
+      <h2 data-reveal="" style="margin:0;font-size:clamp(30px,4vw,54px);line-height:1.04;letter-spacing:-0.03em;font-weight:600;color:#F6F3EC">Problems I've solved.</h2>
+    </div>
+    <div style="display:grid;gap:1px;background:#2A2520;border:1px solid #2A2520">
+      <a data-reveal="" href="#contact" style="background:#16130F;padding:clamp(26px,3vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;align-items:center;color:#F6F3EC" style-hover="background:#1D1913">
+        <div style="display:flex;gap:20px;align-items:baseline">
+          <span style="font-size:12px;font-weight:700;color:#C9743F;letter-spacing:0.08em">01</span>
+          <span style="font-size:clamp(19px,2vw,28px);font-weight:600;line-height:1.2;letter-spacing:-0.02em;max-width:22em">From 135 projects to a structured delivery organisation</span>
+        </div>
+        <div style="display:flex;justify-content:center;align-items:center;text-align:center">
+          <span style="font-size:12px;letter-spacing:0.16em;text-transform:uppercase;font-weight:600;color:#A9A298">ClickLabs</span>
+        </div>
+      </a>
+      <a data-reveal="" href="#contact" style="background:#16130F;padding:clamp(26px,3vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;align-items:center;color:#F6F3EC" style-hover="background:#1D1913">
+        <div style="display:flex;gap:20px;align-items:baseline">
+          <span style="font-size:12px;font-weight:700;color:#C9743F;letter-spacing:0.08em">02</span>
+          <span style="font-size:clamp(19px,2vw,28px);font-weight:600;line-height:1.2;letter-spacing:-0.02em;max-width:22em">From one employee to a 65-person organisation</span>
+        </div>
+        <div style="display:flex;justify-content:center;align-items:center;text-align:center">
+          <span style="font-size:12px;letter-spacing:0.16em;text-transform:uppercase;font-weight:600;color:#A9A298">NZTech</span>
+        </div>
+      </a>
+      <a data-reveal="" href="#contact" style="background:#16130F;padding:clamp(26px,3vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;align-items:center;color:#F6F3EC" style-hover="background:#1D1913">
+        <div style="display:flex;gap:20px;align-items:baseline">
+          <span style="font-size:12px;font-weight:700;color:#C9743F;letter-spacing:0.08em">03</span>
+          <span style="font-size:clamp(19px,2vw,28px);font-weight:600;line-height:1.2;letter-spacing:-0.02em;max-width:22em">From technology leadership to a 225-person business organisation</span>
+        </div>
+        <div style="display:flex;justify-content:center;align-items:center;text-align:center">
+          <span style="font-size:12px;letter-spacing:0.16em;text-transform:uppercase;font-weight:600;color:#A9A298">ClickLabs</span>
+        </div>
+      </a>
+      <a data-reveal="" href="#contact" style="background:#16130F;padding:clamp(26px,3vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;align-items:center;color:#F6F3EC" style-hover="background:#1D1913">
+        <div style="display:flex;gap:20px;align-items:baseline">
+          <span style="font-size:12px;font-weight:700;color:#C9743F;letter-spacing:0.08em">04</span>
+          <span style="font-size:clamp(19px,2vw,28px);font-weight:600;line-height:1.2;letter-spacing:-0.02em;max-width:22em">From services company to product-led venture studio</span>
+        </div>
+        <div style="display:flex;justify-content:center;align-items:center;text-align:center">
+          <span style="font-size:12px;letter-spacing:0.16em;text-transform:uppercase;font-weight:600;color:#A9A298">NestorBird</span>
+        </div>
+      </a>
+      <a data-reveal="" href="#contact" style="background:#16130F;padding:clamp(26px,3vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;align-items:center;color:#F6F3EC" style-hover="background:#1D1913">
+        <div style="display:flex;gap:20px;align-items:baseline">
+          <span style="font-size:12px;font-weight:700;color:#C9743F;letter-spacing:0.08em">05</span>
+          <span style="font-size:clamp(19px,2vw,28px);font-weight:600;line-height:1.2;letter-spacing:-0.02em;max-width:22em">From product idea to retail SaaS platform</span>
+        </div>
+        <div style="display:flex;justify-content:center;align-items:center;text-align:center">
+          <span style="font-size:12px;letter-spacing:0.16em;text-transform:uppercase;font-weight:600;color:#A9A298">GETPOS</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="What I Believe" style="max-width:1240px;margin:0 auto;padding:clamp(72px,8vw,132px) clamp(20px,4vw,56px)">
+  <div data-reveal="" style="margin-bottom:clamp(40px,5vw,68px)">
+    <div style="font-size:11.5px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;color:#A0472A;margin-bottom:18px">Operating philosophy</div>
+    <h2 style="margin:0;font-size:clamp(30px,4vw,54px);line-height:1.04;letter-spacing:-0.03em;font-weight:600">What I believe.</h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 clamp(32px,5vw,80px)">
+    <div data-reveal="" style="padding:clamp(26px,3vw,36px) 0;border-top:1px solid #E6E1D8">
+      <p style="margin:0;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(22px,2.3vw,31px);line-height:1.22;color:#16130F">Strategy without execution is documentation.</p>
+      <p style="margin:14px 0 0;font-size:14px;line-height:1.6;color:#5C564D">A plan is only real once someone's week changes because of it.</p>
+    </div>
+    <div data-reveal="" style="padding:clamp(26px,3vw,36px) 0;border-top:1px solid #E6E1D8">
+      <p style="margin:0;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(22px,2.3vw,31px);line-height:1.22;color:#16130F">A product roadmap without GTM is only a wish list.</p>
+      <p style="margin:14px 0 0;font-size:14px;line-height:1.6;color:#5C564D">Shipping is an input. Revenue and adoption are the output.</p>
+    </div>
+    <div data-reveal="" style="padding:clamp(26px,3vw,36px) 0;border-top:1px solid #E6E1D8">
+      <p style="margin:0;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(22px,2.3vw,31px);line-height:1.22;color:#16130F">Growth and scale are different problems.</p>
+      <p style="margin:14px 0 0;font-size:14px;line-height:1.6;color:#5C564D">Growth adds volume. Scale asks whether the organisation can carry it.</p>
+    </div>
+    <div data-reveal="" style="padding:clamp(26px,3vw,36px) 0;border-top:1px solid #E6E1D8">
+      <p style="margin:0;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(22px,2.3vw,31px);line-height:1.22;color:#16130F">Technology is rarely the constraint. Understanding usually is.</p>
+      <p style="margin:14px 0 0;font-size:14px;line-height:1.6;color:#5C564D">Most stalled initiatives are clarity problems wearing a technical costume.</p>
+    </div>
+    <div data-reveal="" style="padding:clamp(26px,3vw,36px) 0;border-top:1px solid #E6E1D8;border-bottom:1px solid #E6E1D8">
+      <p style="margin:0;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(22px,2.3vw,31px);line-height:1.22;color:#16130F">Scaling a team means developing leaders, not simply adding people.</p>
+      <p style="margin:14px 0 0;font-size:14px;line-height:1.6;color:#5C564D">Headcount without leadership only moves the bottleneck upward.</p>
+    </div>
+    <div data-reveal="" style="padding:clamp(26px,3vw,36px) 0;border-top:1px solid #E6E1D8;border-bottom:1px solid #E6E1D8">
+      <p style="margin:0;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(22px,2.3vw,31px);line-height:1.22;color:#16130F">You don't need to know everything. You need to learn faster than the problem changes.</p>
+      <p style="margin:14px 0 0;font-size:14px;line-height:1.6;color:#5C564D">Twenty years of new stacks taught me speed of understanding beats accumulated expertise.</p>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="How I Work" style="background:#F6F3EC;border-top:1px solid #E6E1D8;border-bottom:1px solid #E6E1D8">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(72px,8vw,128px) clamp(20px,4vw,56px)">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(20px,3vw,48px);align-items:end;margin-bottom:clamp(40px,5vw,64px)">
+      <div>
+        <div data-reveal="" style="font-size:11.5px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;color:#A0472A;margin-bottom:18px">How I work</div>
+        <h2 data-reveal="" style="margin:0;font-size:clamp(30px,4vw,54px);line-height:1.04;letter-spacing:-0.03em;font-weight:600">From complexity to clarity.</h2>
+      </div>
+      <p data-reveal="" style="margin:0;font-size:15px;line-height:1.6;color:#5C564D;max-width:32em">I work inside the business with the team — not from the sidelines with a recommendation deck.</p>
+    </div>
+    <div style="overflow-x:auto">
+    <div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));min-width:900px;gap:1px;background:#E1DBD1;border:1px solid #E1DBD1">
+      <div data-reveal="" style="background:#FBFAF7;padding:clamp(24px,2.8vw,34px);min-height:200px;display:flex;flex-direction:column;gap:22px">
+        <div style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">01</div>
+        <div>
+          <div style="font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#16130F">Understand</div>
+          <p style="margin:10px 0 0;font-size:14px;line-height:1.6;color:#453F38">Understand the business, people, product, technology and economics.</p>
+        </div>
+      </div>
+      <div data-reveal="" style="background:#FBFAF7;padding:clamp(24px,2.8vw,34px);min-height:200px;display:flex;flex-direction:column;gap:22px">
+        <div style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">02</div>
+        <div>
+          <div style="font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#16130F">Simplify</div>
+          <p style="margin:10px 0 0;font-size:14px;line-height:1.6;color:#453F38">Identify what is actually holding the organisation back.</p>
+        </div>
+      </div>
+      <div data-reveal="" style="background:#FBFAF7;padding:clamp(24px,2.8vw,34px);min-height:200px;display:flex;flex-direction:column;gap:22px">
+        <div style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">03</div>
+        <div>
+          <div style="font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#16130F">Design</div>
+          <p style="margin:10px 0 0;font-size:14px;line-height:1.6;color:#453F38">Create a practical operating and execution model.</p>
+        </div>
+      </div>
+      <div data-reveal="" style="background:#FBFAF7;padding:clamp(24px,2.8vw,34px);min-height:200px;display:flex;flex-direction:column;gap:22px">
+        <div style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">04</div>
+        <div>
+          <div style="font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#16130F">Align</div>
+          <p style="margin:10px 0 0;font-size:14px;line-height:1.6;color:#453F38">Bring product, technology, sales, marketing and people together.</p>
+        </div>
+      </div>
+      <div data-reveal="" style="background:#FBFAF7;padding:clamp(24px,2.8vw,34px);min-height:200px;display:flex;flex-direction:column;gap:22px">
+        <div style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">05</div>
+        <div>
+          <div style="font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#16130F">Execute</div>
+          <p style="margin:10px 0 0;font-size:14px;line-height:1.6;color:#453F38">Work closely with the team rather than operating from the sidelines.</p>
+        </div>
+      </div>
+      <div data-reveal="" style="background:#FBFAF7;padding:clamp(24px,2.8vw,34px);min-height:200px;display:flex;flex-direction:column;gap:22px">
+        <div style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">06</div>
+        <div>
+          <div style="font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#16130F">Scale</div>
+          <p style="margin:10px 0 0;font-size:14px;line-height:1.6;color:#453F38">Build systems and leaders so the organisation doesn't depend on one person.</p>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="Where I Add Value" style="max-width:1240px;margin:0 auto;padding:clamp(72px,8vw,132px) clamp(20px,4vw,56px)">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(20px,3vw,48px);align-items:end;margin-bottom:clamp(36px,4vw,56px)">
+    <div>
+      <div data-reveal="" style="font-size:11.5px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;color:#A0472A;margin-bottom:18px">Where I add value</div>
+      <h2 data-reveal="" style="margin:0;font-size:clamp(30px,4vw,54px);line-height:1.04;letter-spacing:-0.03em;font-weight:600;max-width:14em">Where I can add value.</h2>
+    </div>
+    <p data-reveal="" style="margin:0;font-size:15px;line-height:1.6;color:#5C564D;max-width:34em">Five kinds of businesses I work with, and the proof that I have done it in the room: on store floors, at expo stands, at investor forums and with the teams that run the work.</p>
+  </div>
+
+  <div data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0;background:#16130F;color:#F6F3EC;margin-bottom:clamp(40px,5vw,72px)">
+    <div style="position:relative;min-height:300px;background:#1D1913;overflow:hidden" aria-roledescription="carousel" aria-label="Recognition photos">
+      <div style="position:absolute;inset:0;display:flex;width:300%;transform:{{ slideTransform }};transition:{{ slideTransition }}">
+        <div style="position:relative;width:33.3333%;height:100%">
+          <img src="assets/value-select200-evening.jpg" alt="Ashish Tripathi beside the Select 200 Founders' Evening sign, hosted by D Globalist at the Taj Palace, New Delhi" style="width:100%;height:100%;object-fit:cover;object-position:center 36%;display:block">
+        </div>
+        <div style="position:relative;width:33.3333%;height:100%">
+          <img src="assets/value-investors-sydney.jpg" alt="Ashish Tripathi presenting on stage at the Sydney Investors, Professionals and Business Networking Group" style="width:100%;height:100%;object-fit:cover;object-position:30% center;display:block">
+        </div>
+        <div style="position:relative;width:33.3333%;height:100%">
+          <img src="assets/value-punjab-angels.jpg" alt="Ashish Tripathi speaking at a Punjab Angels Network event" style="width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block">
+        </div>
+      </div>
+      <div style="position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:linear-gradient(to top,rgba(22,19,15,0.88),rgba(22,19,15,0))">
+        <span style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#F6F3EC">{{ slideLabel }}</span>
+        <div style="display:flex;gap:4px">
+          <sc-for list="{{ slideDots }}" as="dot" hint-placeholder-count="3">
+            <button type="button" onClick="{{ dot.go }}" aria-label="{{ dot.label }}" aria-pressed="{{ dot.active }}" style="width:28px;height:28px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center"><span style="display:block;width:{{ dot.w }};height:6px;border-radius:3px;background:{{ dot.bg }};transition:width .3s ease"></span></button>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+    <div style="padding:clamp(26px,3.2vw,44px);display:flex;flex-direction:column;gap:22px">
+      <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#C9743F">Recognised &amp; invited</div>
+      <div style="padding-bottom:18px;border-bottom:1px solid #2A2520">
+        <div style="font-size:clamp(18px,1.8vw,23px);font-weight:600;letter-spacing:-0.02em;line-height:1.25">Forbes India × D Globalist Select 200</div>
+        <p style="margin:6px 0 0;font-size:13.5px;line-height:1.55;color:#C6BEB2">DGEMS 2024: NestorBird named among 200 companies with global business potential, in retail technology.</p>
+      </div>
+      <div style="padding-bottom:18px;border-bottom:1px solid #2A2520">
+        <div style="font-size:clamp(16px,1.5vw,19px);font-weight:600;letter-spacing:-0.01em;line-height:1.3">Speaker, Sydney Investors, Professionals &amp; Business Networking Group</div>
+        <p style="margin:6px 0 0;font-size:13.5px;line-height:1.55;color:#C6BEB2">Presented to investors and operators in Australia.</p>
+      </div>
+      <div>
+        <div style="font-size:clamp(16px,1.5vw,19px);font-weight:600;letter-spacing:-0.01em;line-height:1.3">Speaker, Punjab Angels Network</div>
+        <p style="margin:6px 0 0;font-size:13.5px;line-height:1.55;color:#C6BEB2">Spoke at an angel investor forum in India.</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="display:grid;gap:0">
+    <article data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(22px,4vw,64px);align-items:center;padding:clamp(30px,3.6vw,48px) 0;border-top:1px solid #E6E1D8">
+      <div>
+        <div style="display:flex;align-items:baseline;gap:14px"><span style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">01</span><span style="font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#16130F">Founders &amp; business owners</span></div>
+        <h3 style="margin:14px 0 0;font-size:clamp(21px,2.2vw,30px);line-height:1.2;letter-spacing:-0.02em;font-weight:600">When a growing business has become complex and needs structure, focus and execution.</h3>
+        <p style="margin:16px 0 0;font-size:15px;line-height:1.65;color:#453F38">I start where the work happens, map how the business actually runs, then design the operating model, systems and rhythm it needs to scale.</p>
+        <p style="margin:18px 0 0;display:flex;gap:10px;align-items:baseline;font-size:13px;line-height:1.5;color:#5C564D"><span style="flex-shrink:0;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#A0472A">Proof</span><span>Across the table with founders and operators in Australia, Turkey and the UAE.</span></p>
+      </div>
+      <div style="position:relative;aspect-ratio:4/3;overflow:hidden;background:#F1EDE5;border:1px solid #E6E1D8" aria-roledescription="carousel" aria-label="Photos with founders and business owners">
+        <div style="position:absolute;inset:0;display:flex;width:500%;transform:{{ fTransform }};transition:{{ slideTransition }}">
+          <div style="width:20%;height:100%"><img src="assets/founders-1-dinner.jpg" alt="Ashish Tripathi listening at a working dinner with business owners" style="width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block"></div>
+          <div style="width:20%;height:100%"><img src="assets/founders-2-conversation.jpg" alt="Ashish Tripathi in conversation across the table with a business owner" style="width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block"></div>
+          <div style="width:20%;height:100%"><img src="assets/founders-3-forum.jpg" alt="Ashish Tripathi among founders and investors at a business forum in Sydney" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block"></div>
+          <div style="width:20%;height:100%"><img src="assets/founders-5-cafe.jpg" alt="Ashish Tripathi meeting a client team at a cafe in Turkey" style="width:100%;height:100%;object-fit:cover;object-position:60% 55%;display:block"></div>
+          <div style="width:20%;height:100%"><img src="assets/founders-6-onsite.jpg" alt="Ashish Tripathi with the team on site at a cash and carry business in Sharjah" style="width:100%;height:100%;object-fit:cover;object-position:center 55%;display:block"></div>
+        </div>
+        <div style="position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;background:linear-gradient(to top,rgba(22,19,15,0.85),rgba(22,19,15,0))">
+          <span style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#F6F3EC">{{ fLabel }}</span>
+          <div style="display:flex;gap:2px">
+            <sc-for list="{{ fDots }}" as="dot" hint-placeholder-count="5">
+              <button type="button" onClick="{{ dot.go }}" aria-label="{{ dot.label }}" aria-pressed="{{ dot.active }}" style="width:24px;height:28px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center"><span style="display:block;width:{{ dot.w }};height:6px;border-radius:3px;background:{{ dot.bg }};transition:width .3s ease"></span></button>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(22px,4vw,64px);align-items:center;padding:clamp(30px,3.6vw,48px) 0;border-top:1px solid #E6E1D8">
+      <div>
+        <div style="display:flex;align-items:baseline;gap:14px"><span style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">02</span><span style="font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#16130F">Product companies</span></div>
+        <h3 style="margin:14px 0 0;font-size:clamp(21px,2.2vw,30px);line-height:1.2;letter-spacing:-0.02em;font-weight:600">When product strategy needs to connect with GTM and commercial growth.</h3>
+        <p style="margin:16px 0 0;font-size:15px;line-height:1.65;color:#453F38">Roadmap, positioning, pricing and sales enablement worked out together, so the product has a path to market and not only a feature list.</p>
+        <p style="margin:18px 0 0;display:flex;gap:10px;align-items:baseline;font-size:13px;line-height:1.5;color:#5C564D"><span style="flex-shrink:0;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#A0472A">Proof</span><span>Demonstrating NestorBird's products to buyers on our stand at Frappeverse.</span></p>
+      </div>
+      <div style="aspect-ratio:4/3;overflow:hidden;background:#F1EDE5;border:1px solid #E6E1D8">
+        <img src="assets/founders-4-stand.jpg" alt="Ashish Tripathi demonstrating NestorBird products to visitors at the NestorBird stand at Frappeverse" style="width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block">
+      </div>
+    </article>
+
+    <article data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(22px,4vw,64px);align-items:center;padding:clamp(30px,3.6vw,48px) 0;border-top:1px solid #E6E1D8">
+      <div>
+        <div style="display:flex;align-items:baseline;gap:14px"><span style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">03</span><span style="font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#16130F">Technology companies</span></div>
+        <h3 style="margin:14px 0 0;font-size:clamp(21px,2.2vw,30px);line-height:1.2;letter-spacing:-0.02em;font-weight:600">When technology needs to translate into business outcomes.</h3>
+        <p style="margin:16px 0 0;font-size:15px;line-height:1.65;color:#453F38">Twenty years across Java, .NET, ERP, cloud and AI lets me sit between engineering and the business, and turn one into the other.</p>
+        <p style="margin:18px 0 0;display:flex;gap:10px;align-items:baseline;font-size:13px;line-height:1.5;color:#5C564D"><span style="flex-shrink:0;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#A0472A">Proof</span><span>At a Gartner Digital Markets event, where software buyers meet the vendors they choose.</span></p>
+      </div>
+      <div style="aspect-ratio:4/3;overflow:hidden;background:#F1EDE5;border:1px solid #E6E1D8">
+        <img src="assets/value-tech-gartner.jpg" alt="Ashish Tripathi in front of the Gartner Digital Markets backdrop" style="width:100%;height:100%;object-fit:cover;object-position:center 38%;display:block">
+      </div>
+    </article>
+
+    <article data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(22px,4vw,64px);align-items:center;padding:clamp(30px,3.6vw,48px) 0;border-top:1px solid #E6E1D8">
+      <div>
+        <div style="display:flex;align-items:baseline;gap:14px"><span style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">04</span><span style="font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#16130F">Leadership teams</span></div>
+        <h3 style="margin:14px 0 0;font-size:clamp(21px,2.2vw,30px);line-height:1.2;letter-spacing:-0.02em;font-weight:600">When teams need stronger ownership, structure and leadership development.</h3>
+        <p style="margin:16px 0 0;font-size:15px;line-height:1.65;color:#453F38">I have built teams from the first hire to 90 and led a 225-person organisation. The goal is always leaders who can run the work without me.</p>
+        <p style="margin:18px 0 0;display:flex;gap:10px;align-items:baseline;font-size:13px;line-height:1.5;color:#5C564D"><span style="flex-shrink:0;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#A0472A">Proof</span><span>With the NestorBird leadership team.</span></p>
+      </div>
+      <div style="aspect-ratio:4/3;overflow:hidden;background:#F1EDE5;border:1px solid #E6E1D8">
+        <img src="assets/value-leadership-core.jpg" alt="Ashish Tripathi with the NestorBird leadership team, smiling and celebrating together" style="width:100%;height:100%;object-fit:cover;object-position:center 88%;display:block">
+      </div>
+    </article>
+
+    <article data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(22px,4vw,64px);align-items:center;padding:clamp(30px,3.6vw,48px) 0;border-top:1px solid #E6E1D8;border-bottom:1px solid #E6E1D8">
+      <div>
+        <div style="display:flex;align-items:baseline;gap:14px"><span style="font-size:12px;font-weight:700;color:#A0472A;letter-spacing:0.08em">05</span><span style="font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:#16130F">Investors &amp; strategic partners</span></div>
+        <h3 style="margin:14px 0 0;font-size:clamp(21px,2.2vw,30px);line-height:1.2;letter-spacing:-0.02em;font-weight:600">When evaluating businesses, products or operators capable of building and scaling.</h3>
+        <p style="margin:16px 0 0;font-size:15px;line-height:1.65;color:#453F38">An operator's read on a business: what is real, what is fragile, and what it would take to scale.</p>
+        <p style="margin:18px 0 0;display:flex;gap:10px;align-items:baseline;font-size:13px;line-height:1.5;color:#5C564D"><span style="flex-shrink:0;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:#A0472A">Proof</span><span>Presenting at the Sydney Investors, Professionals and Business Networking Group.</span></p>
+      </div>
+      <div style="aspect-ratio:4/3;overflow:hidden;background:#F1EDE5;border:1px solid #E6E1D8">
+        <img src="assets/value-investors-sydney.jpg" alt="Ashish Tripathi presenting on stage at the Sydney Investors, Professionals and Business Networking Group" style="width:100%;height:100%;object-fit:cover;object-position:30% center;display:block">
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="contact" data-screen-label="Contact" style="background:#16130F;color:#F6F3EC">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(80px,9vw,148px) clamp(20px,4vw,56px)">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(32px,5vw,80px);align-items:end">
+      <div>
+        <h2 data-reveal="" style="margin:0;font-size:clamp(32px,4.6vw,66px);line-height:1.02;letter-spacing:-0.035em;font-weight:600;color:#F6F3EC;max-width:16em;text-wrap:balance">Have a complex problem worth solving?</h2>
+      </div>
+      <div data-reveal="">
+        <p style="margin:0;font-size:16px;line-height:1.62;color:#C6BEB2;max-width:32em;text-wrap:pretty">Whether it is a business that needs structure, a product that needs direction, a team that needs to scale or an idea that needs to become executable — let's talk.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:34px">
+          <a href="mailto:hello@ashish-tripathi.com" style="font-size:14px;font-weight:600;color:#16130F;background:#F6F3EC;padding:15px 26px;border-radius:2px" style-hover="background:#C9743F;color:#16130F">Start a Conversation</a>
+          <a href="https://www.linkedin.com/" style="font-size:14px;font-weight:600;color:#F6F3EC;border:1px solid #3A342C;padding:15px 26px;border-radius:2px" style-hover="border-color:#F6F3EC;color:#F6F3EC">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="border-top:1px solid #2A2520">
+    <div style="max-width:1240px;margin:0 auto;padding:36px clamp(20px,4vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;align-items:start">
+      <div>
+        <div style="font-size:15px;font-weight:600;color:#F6F3EC">Ashish Tripathi</div>
+        <div style="margin-top:6px;font-size:12px;color:#A9A298;line-height:1.6">Entrepreneur · Business &amp; Technology Operator</div>
+      </div>
+      <div style="font-size:12px;color:#A9A298;line-height:1.6">Business · Product · Technology · Growth</div>
+      <div style="display:flex;gap:18px">
+        <a href="https://www.linkedin.com/" style="font-size:12.5px;font-weight:500;color:#C6BEB2" style-hover="color:#C9743F">LinkedIn</a>
+        <a href="mailto:hello@ashish-tripathi.com" style="font-size:12.5px;font-weight:500;color:#C6BEB2" style-hover="color:#C9743F">Email</a>
+      </div>
+      <div style="font-size:12px;color:#7A736A">© Ashish Tripathi</div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;animateReveals&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Motion&quot;},&quot;photoTreatment&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;natural&quot;,&quot;muted&quot;],&quot;default&quot;:&quot;natural&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Photography&quot;},&quot;clicklabsImages&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;paper cut&quot;,&quot;grid&quot;],&quot;default&quot;:&quot;paper cut&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Photography&quot;}}">
+class Component extends DCLogic {
+  state = { width: typeof window !== 'undefined' ? window.innerWidth : 1280, menuOpen: false };
+
+  componentDidMount() {
+    this._onResize = () => this.setState({ width: window.innerWidth });
+    window.addEventListener('resize', this._onResize);
+    this.setState({ width: window.innerWidth });
+    requestAnimationFrame(() => this.setupMotion());
+    this.applyPhotoTreatment();
+    this.setupSlides();
+  }
+
+  setupSlides() {
+    this._rm = window.matchMedia('(prefers-reduced-motion: reduce)');
+    this._startSlides = () => {
+      if (this._slideTimer) return;
+      this._slideTimer = setInterval(() => this.setState(s => ({ slide: ((s.slide || 0) + 1) % 3, fSlide: ((s.fSlide || 0) + 1) % 5 })), 4500);
+    };
+    this._stopSlides = () => { clearInterval(this._slideTimer); this._slideTimer = null; };
+    this._onRM = () => { if (this._rm.matches) this._stopSlides(); else this._startSlides(); this.forceUpdate(); };
+    this._rm.addEventListener('change', this._onRM);
+    this._onRM();
+  }
+
+  componentDidUpdate() { this.applyPhotoTreatment(); }
+
+  componentWillUnmount() {
+    window.removeEventListener('resize', this._onResize);
+    if (this._io) this._io.disconnect();
+    if (this._stopSlides) this._stopSlides();
+    if (this._rm && this._onRM) this._rm.removeEventListener('change', this._onRM);
+  }
+
+  applyPhotoTreatment() {
+    const mono = (this.props.photoTreatment || 'natural') === 'muted';
+    document.querySelectorAll('image-slot, section img').forEach(el => {
+      el.style.filter = mono ? 'grayscale(0.85) contrast(1.04)' : '';
+      el.style.transition = 'filter .5s ease';
+    });
+  }
+
+  setupMotion() {
+    const root = document;
+    const animate = this.props.animateReveals !== false
+      && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const counters = Array.from(root.querySelectorAll('[data-count]'));
+    const runCount = (el) => {
+      if (el.dataset.done) return;
+      el.dataset.done = '1';
+      const target = parseInt(el.dataset.count, 10);
+      const suffix = el.dataset.suffix || '';
+      if (!animate) { el.textContent = target + suffix; return; }
+      const dur = 1100, t0 = performance.now();
+      const tick = (t) => {
+        const p = Math.min(1, (t - t0) / dur);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(target * eased) + suffix;
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    };
+
+    const reveals = Array.from(root.querySelectorAll('[data-reveal]'));
+    if (!animate) { counters.forEach(runCount); return; }
+
+    reveals.forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(16px)';
+      el.style.transition = 'opacity .7s cubic-bezier(.22,.61,.36,1), transform .7s cubic-bezier(.22,.61,.36,1)';
+      el.style.willChange = 'opacity, transform';
+    });
+
+    const show = (el) => {
+      const sibs = el.parentElement ? Array.from(el.parentElement.children).filter(c => c.hasAttribute && c.hasAttribute('data-reveal')) : [el];
+      const i = Math.max(0, sibs.indexOf(el));
+      el.style.transitionDelay = Math.min(i, 6) * 70 + 'ms';
+      el.style.opacity = '1';
+      el.style.transform = 'none';
+    };
+
+    this._io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        if (e.target.hasAttribute('data-reveal')) show(e.target);
+        e.target.querySelectorAll && e.target.querySelectorAll('[data-count]').forEach(runCount);
+        if (e.target.hasAttribute('data-count')) runCount(e.target);
+        this._io.unobserve(e.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+
+    reveals.forEach(el => this._io.observe(el));
+    counters.forEach(el => this._io.observe(el));
+
+    // anything already in view on load
+    requestAnimationFrame(() => {
+      reveals.forEach(el => {
+        const r = el.getBoundingClientRect();
+        if (r.top < window.innerHeight * 0.92) { show(el); this._io.unobserve(el); }
+      });
+    });
+  }
+
+  dotsFor(key, labels) {
+    const cur = this.state[key] || 0;
+    return labels.map((l, i) => ({
+      label: 'Show ' + l,
+      active: i === cur,
+      w: i === cur ? '22px' : '6px',
+      bg: i === cur ? '#C9743F' : 'rgba(246,243,236,0.55)',
+      go: () => {
+        this.setState({ [key]: i });
+        if (this._slideTimer) { this._stopSlides(); this._startSlides(); }
+      },
+    }));
+  }
+
+  slideVals() {
+    const fSlide = this.state.fSlide || 0;
+    const fLabels = ['Working dinner with business owners', 'Across the table', 'Business forum, Sydney', 'Client meeting, Turkey', 'On site, Sharjah UAE'];
+    const slide = this.state.slide || 0;
+    const labels = ['Select 200 Founders\' Evening, New Delhi', 'Sydney Investors Group', 'Punjab Angels Network'];
+    const reduced = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    return {
+      slideTransform: 'translateX(-' + (slide * 100 / 3) + '%)',
+      slideTransition: reduced ? 'none' : 'transform .8s cubic-bezier(.22,.61,.36,1)',
+      slideLabel: labels[slide],
+      fTransform: 'translateX(-' + (fSlide * 100 / 5) + '%)',
+      fLabel: fLabels[fSlide],
+      fDots: this.dotsFor('fSlide', fLabels),
+      slideDots: labels.map((l, i) => ({
+        label: 'Show ' + l,
+        active: i === slide,
+        w: i === slide ? '22px' : '6px',
+        bg: i === slide ? '#C9743F' : 'rgba(246,243,236,0.55)',
+        go: () => {
+          this.setState({ slide: i });
+          if (this._slideTimer) { this._stopSlides(); this._startSlides(); }
+        },
+      })),
+    };
+  }
+
+  renderVals() {
+    const desktop = this.state.width >= 1060;
+    return {
+      desktopNav: desktop,
+      mobileNav: !desktop,
+      menuOpen: !desktop && this.state.menuOpen,
+      ...this.slideVals(),
+      paperCL: (this.props.clicklabsImages ?? 'paper cut') !== 'grid',
+      gridCL: (this.props.clicklabsImages ?? 'paper cut') === 'grid',
+      toggleNav: () => this.setState(s => ({ menuOpen: !s.menuOpen })),
+      closeNav: () => this.setState({ menuOpen: false }),
+    };
+  }
+}
+</script>
+</body>
+</html>
